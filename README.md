@@ -160,7 +160,7 @@ func main() {
 | 🔭 **Working On** | Building cloud-native microservices with Go & K8s |
 | 🌱 **Learning** | Advanced system design & distributed systems |
 | 👯 **Open To** | Collaborate on impactful open-source projects |
-| 💬 **Ask Me About** | Go, TypeScript, React, Node.js, Docker, K8s |
+| 💬 **Ask Me About** | Go, TypeScript, Python, Node.js, Docker, K8s |
 | ⚡ **Fun Fact** | I can spend hours naming variables perfectly |
 
 ---
@@ -174,8 +174,6 @@ func main() {
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rahul0070050/rahul0070050/output/github-snake.svg" />
   <img alt="github-snake" src="https://raw.githubusercontent.com/rahul0070050/rahul0070050/output/github-snake.svg" />
 </picture>
-
-> **Note:** To enable the snake animation, add [this GitHub Action](https://github.com/Platane/snk) to your profile repo.
 
 </div>
 
