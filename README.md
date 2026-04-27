@@ -43,7 +43,7 @@ type Developer struct {
 func main() {
 	rahul := Developer{
 		Name:     "Rahul O R",
-		Role:     "Full Stack Developer",
+		Role:     "Software Engineer",
 		Location: "India 🇮🇳",
 		Passion: []string{
 			"Building scalable microservices",
