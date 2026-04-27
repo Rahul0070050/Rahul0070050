@@ -153,42 +153,4 @@ func main() {
 
 </div>
 
-## 💡 What I'm Up To
-
-| | |
-|---|---|
-| 🔭 **Working On** | Building cloud-native microservices with Go & K8s |
-| 🌱 **Learning** | Advanced system design & distributed systems |
-| 👯 **Open To** | Collaborate on impactful open-source projects |
-| 💬 **Ask Me About** | Go, TypeScript, Python, Node.js, Docker, K8s |
-| ⚡ **Fun Fact** | I can spend hours naming variables perfectly |
-
----
-
-## 📈 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rahul0070050/rahul0070050/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rahul0070050/rahul0070050/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/rahul0070050/rahul0070050/output/github-snake.svg" />
-</picture>
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-*"First, solve the problem. Then, write the code."* — John Johnson
-
-**Open to exciting opportunities & collaborations!**
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,50:1a1a2e,100:0d1117&height=120&section=footer&animation=fadeIn" />
-
 </div>
