@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Animated Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=200&section=header&text=Rahul%20O%20R&fontSize=70&fontColor=00d4ff&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=60&descSize=22&descColor=7af79a&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=200&section=header&text=Rahul%20O%20R&fontSize=70&fontColor=00d4ff&fontAlignY=38&desc=Software%20Engineer&descAlignY=60&descSize=22&descColor=7af79a&animation=fadeIn" />
 
 <!-- Typing Animation -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Building+scalable+%26+efficient+web+apps+%F0%9F%9A%80;TypeScript+%7C+Go+%7C+Python+%7C+DevOps;Turning+complex+ideas+into+elegant+code+%E2%9C%A8" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Building+scalable+%26+efficient+web+apps+%F0%9F%9A%80;JavaScript+%7C+Go+%7C+Python+%7C+DevOps;Turning+complex+ideas+into+elegant+code+%E2%9C%A8" alt="Typing SVG" />
 </a>
 
 <br/>
