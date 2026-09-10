@@ -1,93 +1,101 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&pause=1200&color=3FB950&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=150&lines=%24+whoami;Rahul+O+R;%24+cat+role.txt;Software+Engineer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1000&color=00FF41&background=000000&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=190&lines=%3E+whoami;rahul_or;%3E+role;software_engineer;%3E+status;online" alt="Typing SVG" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=3fb950)](https://linkedin.com/in/rahul-or)
-[![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=3fb950)](https://github.com/rahul0070050)
-[![Gmail](https://img.shields.io/badge/Gmail-161b22?style=flat-square&logo=gmail&logoColor=3fb950)](mailto:rahulor2000@email.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=flat-square&logo=firefox&logoColor=3fb950)](https://rahulor.com)
+![status](https://img.shields.io/badge/STATUS-ONLINE-000000?style=flat-square&labelColor=000000&color=000000&logoColor=00FF41)
+![access](https://img.shields.io/badge/ACCESS-GRANTED-000000?style=flat-square&labelColor=000000&color=000000&logoColor=00FF41)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=00FF41)](https://linkedin.com/in/rahul-or)
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=00FF41)](https://github.com/rahul0070050)
+[![Gmail](https://img.shields.io/badge/Gmail-000000?style=flat-square&logo=gmail&logoColor=00FF41)](mailto:rahulor2000@email.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=firefox&logoColor=00FF41)](https://rahulor.com)
 
 </div>
 
 <br/>
 
-### `$ cat about.md`
+🔴 🟡 🟢&nbsp; `root@rahul: ~`
 
-🔴 🟡 🟢&nbsp; `rahul@devbox: ~`
+```diff
++ root@rahul:~# ./whoami.sh
++ user       : rahul_or
++ role       : software engineer
++ location   : india
++ mission    : build scalable systems, break nothing (on purpose)
++ currently  : go + kubernetes + distributed systems
 
-```bash
-$ whoami
-Rahul O R
-Software Engineer based in India
-
-$ cat mission.txt
-Building scalable backend systems and clean, maintainable
-interfaces. Currently deep in cloud-native infrastructure
-with Go and Kubernetes.
-
-$ echo $CURRENTLY_LEARNING
-Distributed systems, service mesh patterns
+- console.log("it works on my machine")
++ ci/cd: passing
 ```
 
 <br/>
 
-### `$ ls skills/`
+🔴 🟡 🟢&nbsp; `root@rahul: ~/skills`
 
-🔴 🟡 🟢&nbsp; `rahul@devbox: ~/skills`
+```diff
++ root@rahul:~/skills# ls -la ./languages
++ typescript   javascript   go   python   bash
 
-```bash
-$ ls -la languages/
-typescript.ts   javascript.js   go.go   python.py   bash.sh
++ root@rahul:~/skills# ls -la ./frontend
++ react   react-native   svelte   redux   tailwindcss   mui   bootstrap   sass
 
-$ ls -la frontend/
-react   react-native   svelte   redux   tailwindcss   mui   bootstrap   sass
++ root@rahul:~/skills# ls -la ./backend
++ node   express   postgresql   mongodb   mysql   redis   firebase   rabbitmq
 
-$ ls -la backend/
-node.js   express   postgresql   mongodb   mysql   redis   firebase   rabbitmq
++ root@rahul:~/skills# ls -la ./devops
++ aws   docker   kubernetes   nginx   git   github-actions   ubuntu
 
-$ ls -la devops/
-aws   docker   kubernetes   nginx   git   github-actions   ubuntu
-
-$ ls -la tools/
-figma   vscode-insiders   postman
++ root@rahul:~/skills# ls -la ./tools
++ figma   vscode-insiders   postman
 ```
 
 <br/>
 
-### `$ ./fetch-stats.sh`
+🔴 🟡 🟢&nbsp; `root@rahul: ~/stats`
 
-🔴 🟡 🟢&nbsp; `rahul@devbox: ~/stats`
+```diff
++ root@rahul:~/stats# ./pull_github_stats.sh --user rahul0070050
++ [████████████████████] 100% :: data pulled
+```
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=rahul0070050&theme=dark&hide_border=true&background=0D1117&stroke=3FB950&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api?username=rahul0070050&show_icons=true&count_private=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&text_color=C9D1D9" width="49%" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=rahul0070050&theme=dark&hide_border=true&background=000000&stroke=00FF41&ring=00FF41&fire=FF003C&currStreakLabel=00FF41&sideLabels=00FF41&sideNums=00FF41&dates=008F11" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api?username=rahul0070050&show_icons=true&count_private=true&theme=dark&hide_border=true&bg_color=000000&title_color=00FF41&icon_color=00FF41&text_color=00FF41" width="49%" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=rahul0070050&langs_count=10&show_icons=true&locale=en&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=C9D1D9" width="40%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs?username=rahul0070050&langs_count=10&show_icons=true&locale=en&layout=compact&theme=dark&hide_border=true&bg_color=000000&title_color=00FF41&text_color=00FF41" width="40%" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rahul0070050&bg_color=0D1117&color=3FB950&line=3FB950&point=C9D1D9&area=true&area_color=3FB950&hide_border=true" width="97%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rahul0070050&bg_color=000000&color=00FF41&line=00FF41&point=FF003C&area=true&area_color=00FF41&hide_border=true" width="97%" />
 
 </div>
 
 <br/>
 
-### `$ cat contact.md`
+🔴 🟡 🟢&nbsp; `root@rahul: ~/contact`
 
-🔴 🟡 🟢&nbsp; `rahul@devbox: ~/contact`
+```diff
++ root@rahul:~/contact# cat contact.txt
++ linkedin   : linkedin.com/in/rahul-or
++ github     : github.com/rahul0070050
++ email      : rahulor2000@email.com
++ portfolio  : rahulor.com
+```
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=3fb950)](https://linkedin.com/in/rahul-or)
-[![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=3fb950)](https://github.com/rahul0070050)
-[![Gmail](https://img.shields.io/badge/Gmail-161b22?style=flat-square&logo=gmail&logoColor=3fb950)](mailto:rahulor2000@email.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=flat-square&logo=firefox&logoColor=3fb950)](https://rahulor.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=00FF41)](https://linkedin.com/in/rahul-or)
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=00FF41)](https://github.com/rahul0070050)
+[![Gmail](https://img.shields.io/badge/Gmail-000000?style=flat-square&logo=gmail&logoColor=00FF41)](mailto:rahulor2000@email.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=firefox&logoColor=00FF41)](https://rahulor.com)
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=rahul0070050&label=Profile+Views&color=3fb950&style=flat-square" alt="profile views" />
-
-<br/>
-
-<sub>$ exit</sub>
+<img src="https://komarev.com/ghpvc/?username=rahul0070050&label=Profile+Views&color=00FF41&style=flat-square" alt="profile views" />
 
 </div>
+
+```diff
++ root@rahul:~# echo "connection closed"
++ connection closed.
++ 01000010 01111001 01100101 00100001
+```
