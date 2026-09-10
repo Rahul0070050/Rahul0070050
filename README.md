@@ -1,156 +1,93 @@
 <div align="center">
 
-<!-- Animated Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=200&section=header&text=Rahul%20O%20R&fontSize=70&fontColor=00d4ff&fontAlignY=38&desc=Software%20Engineer&descAlignY=60&descSize=22&descColor=7af79a&animation=fadeIn" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&pause=1200&color=3FB950&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=150&lines=%24+whoami;Rahul+O+R;%24+cat+role.txt;Software+Engineer" alt="Typing SVG" />
 
-<!-- Typing Animation -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Building+scalable+%26+efficient+web+apps+%F0%9F%9A%80;JavaScript+%7C+Go+%7C+Python+%7C+DevOps;Turning+complex+ideas+into+elegant+code+%E2%9C%A8" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<!-- Social Badges -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rahul-or)
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rahul0070050)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rahulor2000@email.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=00d4ff)](https://rahulor.com)
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=rahul0070050&label=Profile+Views&color=00d4ff&style=flat-square" alt="profile views" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=3fb950)](https://linkedin.com/in/rahul-or)
+[![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=3fb950)](https://github.com/rahul0070050)
+[![Gmail](https://img.shields.io/badge/Gmail-161b22?style=flat-square&logo=gmail&logoColor=3fb950)](mailto:rahulor2000@email.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=flat-square&logo=firefox&logoColor=3fb950)](https://rahulor.com)
 
 </div>
 
----
+<br/>
 
-## 👨‍💻 About Me
+### `$ cat about.md`
 
-```go
-package main
+🔴 🟡 🟢&nbsp; `rahul@devbox: ~`
 
-import "fmt"
+```bash
+$ whoami
+Rahul O R
+Software Engineer based in India
 
-type Developer struct {
-	Name         string
-	Role         string
-	Location     string
-	Passion      []string
-	CurrentFocus string
-	FunFact      string
-}
+$ cat mission.txt
+Building scalable backend systems and clean, maintainable
+interfaces. Currently deep in cloud-native infrastructure
+with Go and Kubernetes.
 
-func main() {
-	rahul := Developer{
-		Name:     "Rahul O R",
-		Role:     "Software Engineer",
-		Location: "India 🇮🇳",
-		Passion: []string{
-			"Building scalable microservices",
-			"Crafting seamless UI/UX experiences",
-			"Exploring distributed systems",
-			"Writing clean, maintainable code",
-		},
-		CurrentFocus: "Cloud-native apps with Go & Kubernetes",
-		FunFact:      "I debug with console.log and I'm not ashamed 😄",
-	}
-	fmt.Printf("Hey there! I'm %s 👋\n", rahul.Name)
-}
+$ echo $CURRENTLY_LEARNING
+Distributed systems, service mesh patterns
 ```
 
----
-
-## 🛠️ Tech Stack
-
-<details open>
-<summary><b>⚡ Languages</b></summary>
 <br/>
 
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Shell Script](https://img.shields.io/badge/Shell_Script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
+### `$ ls skills/`
 
-</details>
+🔴 🟡 🟢&nbsp; `rahul@devbox: ~/skills`
 
-<details open>
-<summary><b>🖥️ Frontend</b></summary>
+```bash
+$ ls -la languages/
+typescript.ts   javascript.js   go.go   python.py   bash.sh
+
+$ ls -la frontend/
+react   react-native   svelte   redux   tailwindcss   mui   bootstrap   sass
+
+$ ls -la backend/
+node.js   express   postgresql   mongodb   mysql   redis   firebase   rabbitmq
+
+$ ls -la devops/
+aws   docker   kubernetes   nginx   git   github-actions   ubuntu
+
+$ ls -la tools/
+figma   vscode-insiders   postman
+```
+
 <br/>
 
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React Native](https://img.shields.io/badge/React_Native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Svelte](https://img.shields.io/badge/Svelte-%23f1413d.svg?style=for-the-badge&logo=svelte&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+### `$ ./fetch-stats.sh`
 
-</details>
-
-<details open>
-<summary><b>🔧 Backend & Databases</b></summary>
-<br/>
-
-![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>☁️ DevOps & Cloud</b></summary>
-<br/>
-
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>🎨 Tools & Design</b></summary>
-<br/>
-
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code%20Insiders-35b393.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-</details>
-
----
-
-## 📊 GitHub Analytics
+🔴 🟡 🟢&nbsp; `rahul@devbox: ~/stats`
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=rahul0070050&theme=tokyonight&hide_border=true&background=0D1117&stroke=00d4ff&ring=00d4ff&fire=ff6b6b&currStreakLabel=00d4ff" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api?username=rahul0070050&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00d4ff&icon_color=7af79a&text_color=ffffff" width="49%" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=rahul0070050&theme=dark&hide_border=true&background=0D1117&stroke=3FB950&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api?username=rahul0070050&show_icons=true&count_private=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&text_color=C9D1D9" width="49%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs?username=rahul0070050&langs_count=10&show_icons=true&locale=en&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=C9D1D9" width="40%" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rahul0070050&bg_color=0D1117&color=3FB950&line=3FB950&point=C9D1D9&area=true&area_color=3FB950&hide_border=true" width="97%" />
 
 </div>
+
+<br/>
+
+### `$ cat contact.md`
+
+🔴 🟡 🟢&nbsp; `rahul@devbox: ~/contact`
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=rahul0070050&langs_count=10&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00d4ff&text_color=ffffff" width="40%" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=3fb950)](https://linkedin.com/in/rahul-or)
+[![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=3fb950)](https://github.com/rahul0070050)
+[![Gmail](https://img.shields.io/badge/Gmail-161b22?style=flat-square&logo=gmail&logoColor=3fb950)](mailto:rahulor2000@email.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=flat-square&logo=firefox&logoColor=3fb950)](https://rahulor.com)
 
-</div>
+<br/>
 
-<div align="center">
+<img src="https://komarev.com/ghpvc/?username=rahul0070050&label=Profile+Views&color=3fb950&style=flat-square" alt="profile views" />
 
-[![Rahul O R's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=rahul0070050&bg_color=0d1117&color=00d4ff&line=00d4ff&point=7af79a&area=true&area_color=00d4ff&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<br/>
 
-</div>
+<sub>$ exit</sub>
 
 </div>
