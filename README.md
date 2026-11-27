@@ -1,101 +1,65 @@
-<div align="center">
+# Rahul O R
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1000&color=00FF41&background=000000&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=190&lines=%3E+whoami;rahul_o_r;%3E+role;software_engineer;%3E+status;online" alt="Typing SVG" />
+**Software Engineer | Backend & Cloud-Native Systems**
 
-![status](https://img.shields.io/badge/STATUS-ONLINE-000000?style=flat-square&labelColor=000000&color=000000&logoColor=00FF41)
-![access](https://img.shields.io/badge/ACCESS-GRANTED-000000?style=flat-square&labelColor=000000&color=000000&logoColor=00FF41)
+Building scalable applications, backend services, and reliable systems with Go, TypeScript, and modern cloud technologies.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=00FF41)](https://linkedin.com/in/rahul-or)
-[![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=00FF41)](https://github.com/rahul0070050)
-[![Gmail](https://img.shields.io/badge/Gmail-000000?style=flat-square&logo=gmail&logoColor=00FF41)](mailto:rahulor2000@email.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=firefox&logoColor=00FF41)](https://rahulor.com)
+[Portfolio](https://rahulor.com) · [LinkedIn](https://linkedin.com/in/rahul-or) · [Email](mailto:rahulor2000@email.com)
 
-</div>
+---
 
-<br/>
+## About Me
 
-🔴 🟡 🟢&nbsp; `root@rahul: ~`
+I'm a software engineer interested in building reliable software, designing scalable backend architectures, and solving real-world engineering problems.
 
-```diff
-+ root@rahul:~# ./whoami.sh
-+ user       : rahul_o_r
-+ role       : software engineer
-+ location   : india
-+ mission    : build scalable systems, break nothing (on purpose)
-+ currently  : go + kubernetes + distributed systems
+I work across the full stack, with a focus on backend development, system architecture, cloud infrastructure, and developer experience. I value clean code, maintainable systems, and continuous learning.
 
-- console.log("it works on my machine")
-+ ci/cd: passing
-```
+---
 
-<br/>
+## Technical Skills
 
-🔴 🟡 🟢&nbsp; `root@rahul: ~/skills`
+| Category | Technologies |
+|---|---|
+| **Languages** | TypeScript, JavaScript, Go, Python |
+| **Frontend** | React, Next.js, React Native, Tailwind CSS |
+| **Backend** | Node.js, Express, Go, REST APIs |
+| **Databases** | PostgreSQL, MongoDB, Redis |
+| **Infrastructure** | AWS, Docker, Kubernetes |
+| **Tools** | Git, GitHub Actions, RabbitMQ |
 
-```diff
-+ root@rahul:~/skills# ls -la ./languages
-+ typescript   javascript   go   python   bash
+---
 
-+ root@rahul:~/skills# ls -la ./frontend
-+ react   react-native   svelte   redux   tailwindcss   mui   bootstrap   sass
+## Featured Projects
 
-+ root@rahul:~/skills# ls -la ./backend
-+ node   express   postgresql   mongodb   mysql   redis   firebase   rabbitmq
+### [LocalShare](https://github.com/Rahul0070050/localshare)
+**Cross-platform Local Network File Sharing**
 
-+ root@rahul:~/skills# ls -la ./devops
-+ aws   docker   kubernetes   nginx   git   github-actions   ubuntu
+A desktop application for securely sharing selected folders and files across devices on the same local network, with a browser-based interface for accessing shared content.
 
-+ root@rahul:~/skills# ls -la ./tools
-+ figma   vscode-insiders   postman
-```
+`JavaScript` `Electron` `Next.js` `Local Networking`
 
-<br/>
+### [Subtivio](https://github.com/Rahul0070050/Subtivio)
+**Subtitle Creation & Translation Platform**
 
-🔴 🟡 🟢&nbsp; `root@rahul: ~/stats`
+A subtitle editing platform focused on creating, managing, and translating subtitles through an intuitive editing experience.
 
-```diff
-+ root@rahul:~/stats# ./pull_github_stats.sh --user rahul0070050
-+ [████████████████████] 100% :: data pulled
-```
+`Next.js` `TypeScript` `React` `Subtitle Processing`
 
-<div align="center">
+---
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=rahul0070050&theme=dark&hide_border=true&background=000000&stroke=00FF41&ring=00FF41&fire=FF003C&currStreakLabel=00FF41&sideLabels=00FF41&sideNums=00FF41&dates=008F11" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api?username=rahul0070050&show_icons=true&count_private=true&theme=dark&hide_border=true&bg_color=000000&title_color=00FF41&icon_color=00FF41&text_color=00FF41" width="49%" />
+## GitHub Activity
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=rahul0070050&langs_count=10&show_icons=true&locale=en&layout=compact&theme=dark&hide_border=true&bg_color=000000&title_color=00FF41&text_color=00FF41" width="40%" />
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=Rahul0070050&show_icons=true&hide_border=true&theme=transparent" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rahul0070050&layout=compact&hide_border=true&theme=transparent" height="160" />
+</p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rahul0070050&bg_color=000000&color=00FF41&line=00FF41&point=FF003C&area=true&area_color=00FF41&hide_border=true" width="97%" />
+<p align="left">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rahul0070050&hide_border=true&theme=transparent" height="160" />
+</p>
 
-</div>
+---
 
-<br/>
+## Connect
 
-🔴 🟡 🟢&nbsp; `root@rahul: ~/contact`
-
-```diff
-+ root@rahul:~/contact# cat contact.txt
-+ linkedin   : linkedin.com/in/rahul-or
-+ github     : github.com/rahul0070050
-+ email      : rahulor2000@email.com
-+ portfolio  : rahulor.com
-```
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=00FF41)](https://linkedin.com/in/rahul-or)
-[![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=00FF41)](https://github.com/rahul0070050)
-[![Gmail](https://img.shields.io/badge/Gmail-000000?style=flat-square&logo=gmail&logoColor=00FF41)](mailto:rahulor2000@email.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=firefox&logoColor=00FF41)](https://rahulor.com)
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=rahul0070050&label=Profile+Views&color=00FF41&style=flat-square" alt="profile views" />
-
-</div>
-
-```diff
-+ root@rahul:~# echo "connection closed"
-+ connection closed.
-+ 01000010 01111001 01100101 00100001
-```
+[Website](https://rahulor.com) · [LinkedIn](https://linkedin.com/in/rahul-or) · [GitHub](https://github.com/Rahul0070050) · [Email](mailto:rahulor2000@email.com)
