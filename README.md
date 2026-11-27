@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1000&color=00FF41&background=000000&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=190&lines=%3E+whoami;rahul_or;%3E+role;software_engineer;%3E+status;online" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1000&color=00FF41&background=000000&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=190&lines=%3E+whoami;rahul_o_r;%3E+role;software_engineer;%3E+status;online" alt="Typing SVG" />
 
 ![status](https://img.shields.io/badge/STATUS-ONLINE-000000?style=flat-square&labelColor=000000&color=000000&logoColor=00FF41)
 ![access](https://img.shields.io/badge/ACCESS-GRANTED-000000?style=flat-square&labelColor=000000&color=000000&logoColor=00FF41)
@@ -18,7 +18,7 @@
 
 ```diff
 + root@rahul:~# ./whoami.sh
-+ user       : rahul_or
++ user       : rahul_o_r
 + role       : software engineer
 + location   : india
 + mission    : build scalable systems, break nothing (on purpose)
